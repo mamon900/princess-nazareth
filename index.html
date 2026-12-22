@@ -219,23 +219,21 @@ legend .small,.lbl .small{color:var(--muted);font-weight:400}
 .rbtn:hover{background:rgba(255,255,255,.2)}
 .rbtn:active{transform:scale(.95)}
 .rbtn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
-.rtrack{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 12px;margin:0 var(--m)}
+.rtrack{display:grid;grid-auto-flow:column;grid-auto-columns:min(66vw,300px);gap:var(--gut);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;margin:0 var(--m);padding-bottom:6px;scrollbar-width:none}
 .rtrack::-webkit-scrollbar{display:none}
 .rtrack:focus-visible{outline:3px solid var(--ink);outline-offset:-3px}
 .rl{scroll-snap-align:start;display:grid;align-content:start}
 .rl-v{aspect-ratio:2/3;overflow:hidden;background:var(--onyx)}
 .rl-v video{width:100%;height:100%;object-fit:cover;display:block;cursor:pointer}
 .rl h3{font-size:var(--step-body);font-weight:500;line-height:1.4;margin-top:14px}
-.rl-a{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:10px}
-.btn.sm{min-height:44px;padding:0 14px;font-size:var(--step-small)}
+.rl-a{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:12px}
+.btn.sm{min-height:46px;padding:0 18px;font-size:var(--step-small)}
 @media (min-width:900px){
   .rhead{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gut);align-items:end}
   .rhead h2{grid-column:1 / span 6}
   .rhead p{grid-column:7 / span 4}
   .rnav{display:flex;gap:8px;grid-column:11 / span 2;justify-self:end}
-  .rtrack{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - var(--gut)*4)/5);gap:var(--gut);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:none}
-  .rl-a{gap:10px 18px;margin-top:12px}
-  .btn.sm{min-height:46px;padding:0 18px}
+  .rtrack{grid-auto-columns:calc((100% - var(--gut)*4)/5)}
 }
 
 /* ───── visit: the number as display type ───── */
@@ -371,7 +369,7 @@ legend .small,.lbl .small{color:var(--muted);font-weight:400}
     <p>14 بدلة من الريلز تبعتنا. اسألي عن أي وحدة على واتساب، أو احجزي موعد وجرّبيها.</p>
     <div class="rnav"><button type="button" class="rbtn" data-dir="-1" aria-label="البدلات السابقة">→</button><button type="button" class="rbtn" data-dir="1" aria-label="البدلات التالية">←</button></div>
   </div>
-  <div class="rtrack" id="rtrack" aria-label="ريلز البدلات">
+  <div class="rtrack" id="rtrack" tabindex="0" role="region" aria-label="ريلز البدلات">
     <article class="rl">
       <div class="rl-v"><video muted loop playsinline preload="none" poster="media/reels/DhN6ZT1IsPf.jpg" width="480" height="720" aria-label="فيديو بدلة شامبين مطرّز، مجموعة 2027"><source src="media/reels/DhN6ZT1IsPf.mp4" type="video/mp4"></video></div>
       <h3>شامبين مطرّز <span class="num">2027</span></h3>
@@ -673,9 +671,6 @@ legend .small,.lbl .small{color:var(--muted);font-weight:400}
   /* the reels window: a loop plays only while it is on screen */
   var track=document.getElementById('rtrack');
   if(track){
-    var wide=matchMedia('(min-width:900px)');
-    function strip(){if(wide.matches){track.setAttribute('tabindex','0');track.setAttribute('role','region')}else{track.removeAttribute('tabindex');track.removeAttribute('role')}}
-    strip();(wide.addEventListener?wide.addEventListener('change',strip):wide.addListener(strip));
     var vids=[].slice.call(track.querySelectorAll('video'));
     if(!reduce&&'IntersectionObserver' in window){
       var vio=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()})},{threshold:.6});
