@@ -221,6 +221,8 @@ legend .small,.lbl .small{color:var(--muted);font-weight:400}
 .rbtn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 .rtrack{display:grid;grid-auto-flow:column;grid-auto-columns:min(66vw,300px);gap:var(--gut);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;margin:0 var(--m);padding-bottom:6px;scrollbar-width:none}
 .rtrack::-webkit-scrollbar{display:none}
+.rtrack.swipe{touch-action:pan-y pinch-zoom}
+.rtrack.drag{scroll-snap-type:none}
 .rtrack:focus-visible{outline:3px solid var(--ink);outline-offset:-3px}
 .rl{scroll-snap-align:start;display:grid;align-content:start}
 .rl-v{aspect-ratio:2/3;overflow:hidden;background:var(--onyx)}
@@ -682,6 +684,26 @@ legend .small,.lbl .small{color:var(--muted);font-weight:400}
       var rtl=getComputedStyle(track).direction==='rtl';
       track.scrollBy({left:(rtl?-1:1)*(+b.dataset.dir)*w*2,behavior:reduce?'auto':'smooth'});
     })});
+    /* touch: the strip moves only on a clearly sideways swipe, one dress per swipe;
+       a drag down the page never moves it */
+    var sx=0,sy=0,sl=0,t0=0,mode=0,from=0;
+    function isRtl(){return getComputedStyle(track).direction==='rtl'}
+    function tiles(){return [].slice.call(track.querySelectorAll('.rl'))}
+    function current(){var tr=track.getBoundingClientRect(),r=isRtl(),best=0,bd=1e9;tiles().forEach(function(t,i){var b=t.getBoundingClientRect(),d=Math.abs(r?b.right-tr.right:b.left-tr.left);if(d<bd){bd=d;best=i}});return best}
+    function settle(){track.classList.remove('drag')}
+    function goTo(i){var ts=tiles();i=Math.max(0,Math.min(ts.length-1,i));var tr=track.getBoundingClientRect(),b=ts[i].getBoundingClientRect();
+      track.scrollBy({left:isRtl()?b.right-tr.right:b.left-tr.left,behavior:reduce?'auto':'smooth'});
+      if('onscrollend' in window)track.addEventListener('scrollend',settle,{once:true});setTimeout(settle,800)}
+    track.classList.add('swipe');
+    track.addEventListener('touchstart',function(e){if(e.touches.length>1){mode=-1;return}var p=e.touches[0];sx=p.clientX;sy=p.clientY;sl=track.scrollLeft;t0=Date.now();mode=0},{passive:true});
+    track.addEventListener('touchmove',function(e){if(mode<0)return;var p=e.touches[0],dx=p.clientX-sx,dy=p.clientY-sy;
+      if(mode===0){if(Math.abs(dx)<10&&Math.abs(dy)<10)return;mode=Math.abs(dx)>Math.abs(dy)*1.2?1:-1;if(mode===1){from=current();track.classList.add('drag')}}
+      if(mode===1){if(e.cancelable)e.preventDefault();track.scrollLeft=sl-dx}},{passive:false});
+    track.addEventListener('touchend',function(e){if(mode!==1){mode=0;return}mode=0;
+      var dx=e.changedTouches[0].clientX-sx,w=tiles()[0].getBoundingClientRect().width,fast=Math.abs(dx)/Math.max(1,Date.now()-t0)>.35;
+      var dir=isRtl()?(dx>0?1:-1):(dx<0?1:-1),steps=(Math.abs(dx)>40||fast)?Math.max(1,Math.round(Math.abs(dx)/w)):0;
+      goTo(from+dir*steps)});
+    track.addEventListener('touchcancel',function(){if(mode===1)goTo(from);mode=0});
     track.addEventListener('click',function(e){var a=e.target.closest('a[data-look]');if(!a)return;
       var inp=document.querySelector('#bk input[name="look"][value="'+a.dataset.look+'"]');
       if(inp){inp.checked=true;inp.dispatchEvent(new Event('change',{bubbles:true}))}});
