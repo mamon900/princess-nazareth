@@ -219,21 +219,23 @@ legend .small,.lbl .small{color:var(--muted);font-weight:400}
 .rbtn:hover{background:rgba(255,255,255,.2)}
 .rbtn:active{transform:scale(.95)}
 .rbtn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
-.rtrack{display:grid;grid-auto-flow:column;grid-auto-columns:min(66vw,300px);gap:var(--gut);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;margin:0 var(--m);padding-bottom:6px;scrollbar-width:none}
+.rtrack{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 12px;margin:0 var(--m)}
 .rtrack::-webkit-scrollbar{display:none}
 .rtrack:focus-visible{outline:3px solid var(--ink);outline-offset:-3px}
 .rl{scroll-snap-align:start;display:grid;align-content:start}
 .rl-v{aspect-ratio:2/3;overflow:hidden;background:var(--onyx)}
 .rl-v video{width:100%;height:100%;object-fit:cover;display:block;cursor:pointer}
 .rl h3{font-size:var(--step-body);font-weight:500;line-height:1.4;margin-top:14px}
-.rl-a{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:12px}
-.btn.sm{min-height:46px;padding:0 18px;font-size:var(--step-small)}
+.rl-a{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:10px}
+.btn.sm{min-height:44px;padding:0 14px;font-size:var(--step-small)}
 @media (min-width:900px){
   .rhead{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gut);align-items:end}
   .rhead h2{grid-column:1 / span 6}
   .rhead p{grid-column:7 / span 4}
   .rnav{display:flex;gap:8px;grid-column:11 / span 2;justify-self:end}
-  .rtrack{grid-auto-columns:calc((100% - var(--gut)*4)/5)}
+  .rtrack{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - var(--gut)*4)/5);gap:var(--gut);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:none}
+  .rl-a{gap:10px 18px;margin-top:12px}
+  .btn.sm{min-height:46px;padding:0 18px}
 }
 
 /* ───── visit: the number as display type ───── */
@@ -316,7 +318,7 @@ legend .small,.lbl .small{color:var(--muted);font-weight:400}
 
   <div class="panel p2" id="collection">
     <figure>
-      <img src="img/Dg72Q2-C3pr.jpg" width="696" height="870" loading="lazy" alt="عارضة ببدلة عرس زهرية مطرّزة بالكريستال، من مجموعة 2027">
+      <img src="img/white/Dg72Q2-C3pr.jpg" width="696" height="870" loading="lazy" alt="عارضة ببدلة عرس زهرية مطرّزة بالكريستال، من مجموعة 2027">
       <figcaption class="cap">زهري، من مجموعة <span class="num">2027</span></figcaption>
     </figure>
     <div class="copy" data-rise>
@@ -329,7 +331,7 @@ legend .small,.lbl .small{color:var(--muted);font-weight:400}
 
   <div class="panel p3">
     <figure>
-      <img src="img/DgvHLPHxIO_.jpg" width="717" height="896" loading="lazy" alt="عارضة بفستان عرس أبيض منفوش بصدر كورسيه مطرّز، من مجموعة 2027">
+      <img src="img/white/DgvHLPHxIO_.jpg" width="717" height="896" loading="lazy" alt="عارضة بفستان عرس أبيض منفوش بصدر كورسيه مطرّز، من مجموعة 2027">
       <figcaption class="cap">أبيض، من مجموعة <span class="num">2027</span></figcaption>
     </figure>
     <div class="copy" data-rise>
@@ -343,19 +345,19 @@ legend .small,.lbl .small{color:var(--muted);font-weight:400}
 <section id="colours" aria-label="الألوان">
   <article class="chapter" style="--field:var(--cocoa)">
     <h2 class="t">بدلتك البيضاء، بداية قصة</h2>
-    <figure class="por"><img src="img/DWmIq9TCmLg.jpg" width="536" height="670" loading="lazy" alt="عارضة بتاج وبدلة عرس بيضاء بكتف واحد وكُم شفاف مطرّز"></figure>
+    <figure class="por"><img src="img/white/DWmIq9TCmLg.jpg" width="536" height="670" loading="lazy" alt="عارضة بتاج وبدلة عرس بيضاء بكتف واحد وكُم شفاف مطرّز"></figure>
     <p>خلّي لحظتك تكون مختلفة، بإطلالة ما بتتكرر.</p>
     <a class="tl" href="https://wa.me/972543490902?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20%D8%A8%D8%B1%D9%86%D8%B3%D9%8A%D8%B3%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%A7%D9%84%D8%A8%D8%AF%D9%84%D8%A9%20%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1%20%D8%A8%D8%A7%D9%84%D9%83%D9%85%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7%D9%81%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D9%88%D8%A8%D8%AF%D9%8A%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%D9%87%D8%A7." target="_blank" rel="noopener">اسألي عن هالبدلة <span class="ar" aria-hidden="true">←</span></a>
   </article>
   <article class="chapter" style="--field:var(--bronze)">
     <h3 class="t">اختاري الذهب</h3>
-    <figure class="por"><img src="img/DZFzYxRKwLO.jpg" width="546" height="682" loading="lazy" alt="عارضة ببدلة عرس ذهبية مطرّزة من الصدر للذيل"></figure>
+    <figure class="por"><img src="img/white/DZFzYxRKwLO.jpg" width="546" height="682" loading="lazy" alt="عارضة ببدلة عرس ذهبية مطرّزة من الصدر للذيل"></figure>
     <p>لأن ليلة العمر تستحق إطلالة ملكية. اختاري الذهب، واختاري التميّز.</p>
     <a class="tl" href="https://wa.me/972543490902?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20%D8%A8%D8%B1%D9%86%D8%B3%D9%8A%D8%B3%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%A7%D9%84%D8%A8%D8%AF%D9%84%D8%A9%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D9%88%D8%A8%D8%AF%D9%8A%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%D9%87%D8%A7." target="_blank" rel="noopener">اسألي عن هالبدلة <span class="ar" aria-hidden="true">←</span></a>
   </article>
   <article class="chapter" style="--field:var(--onyx)">
     <h3 class="t">فخامة سوداء</h3>
-    <figure class="por"><img src="img/DUEA8loCjaJ.jpg" width="582" height="727" loading="lazy" alt="بدلة عروس سوداء منفوشة بأكمام دانتيل مطرّزة"></figure>
+    <figure class="por"><img src="img/white/DUEA8loCjaJ.jpg" width="582" height="727" loading="lazy" alt="بدلة عروس سوداء منفوشة بأكمام دانتيل مطرّزة"></figure>
     <p>بدلة عروس سوداء بتجمع الجرأة والفخامة والتميّز، للعروس اللي بدها إطلالة ما بتنتسى.</p>
     <a class="tl" href="https://wa.me/972543490902?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20%D8%A8%D8%B1%D9%86%D8%B3%D9%8A%D8%B3%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%A7%D9%84%D8%A8%D8%AF%D9%84%D8%A9%20%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D8%A1%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D9%88%D8%A8%D8%AF%D9%8A%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%D9%87%D8%A7." target="_blank" rel="noopener">اسألي عن هالبدلة <span class="ar" aria-hidden="true">←</span></a>
   </article>
@@ -369,7 +371,7 @@ legend .small,.lbl .small{color:var(--muted);font-weight:400}
     <p>14 بدلة من الريلز تبعتنا. اسألي عن أي وحدة على واتساب، أو احجزي موعد وجرّبيها.</p>
     <div class="rnav"><button type="button" class="rbtn" data-dir="-1" aria-label="البدلات السابقة">→</button><button type="button" class="rbtn" data-dir="1" aria-label="البدلات التالية">←</button></div>
   </div>
-  <div class="rtrack" id="rtrack" tabindex="0" role="region" aria-label="ريلز البدلات">
+  <div class="rtrack" id="rtrack" aria-label="ريلز البدلات">
     <article class="rl">
       <div class="rl-v"><video muted loop playsinline preload="none" poster="media/reels/DhN6ZT1IsPf.jpg" width="480" height="720" aria-label="فيديو بدلة شامبين مطرّز، مجموعة 2027"><source src="media/reels/DhN6ZT1IsPf.mp4" type="video/mp4"></video></div>
       <h3>شامبين مطرّز <span class="num">2027</span></h3>
@@ -453,7 +455,7 @@ legend .small,.lbl .small{color:var(--muted);font-weight:400}
     <div class="intro" data-rise>
       <h2 id="how-h">كيف بيصير الموعد</h2>
       <p>من أول ما تشوفي البدلة على الموقع، لحد ما تجربيها بالمحل بشارع الجليل.</p>
-      <figure class="how-ph"><img src="img/DbOO4d3KC_g.jpg" width="1014" height="1267" loading="lazy" alt="عارضة ببدلة عرس بيضاء بصدر كورسيه لامع، بجنينة"><figcaption class="cap">أبيض كورسيه، من تشكيلة البدلات البيضاء</figcaption></figure>
+      <figure class="how-ph"><img src="img/white/DbOO4d3KC_g.jpg" width="1014" height="1267" loading="lazy" alt="عارضة ببدلة عرس بيضاء بصدر كورسيه لامع، بجنينة"><figcaption class="cap">أبيض كورسيه، من تشكيلة البدلات البيضاء</figcaption></figure>
     </div>
     <div class="slip" data-rise>
       <div>
@@ -487,21 +489,21 @@ legend .small,.lbl .small{color:var(--muted);font-weight:400}
   <div class="grid">
     <figure class="frame" aria-label="البدلة اللي اخترتيها">
       <div class="imgs" id="frame">
-        <img class="on" src="img/DhN6ZT1IsPf.jpg" width="655" height="819" loading="lazy" alt="بدلة عرس شامبين مطرّزة بالكريستال من مجموعة 2027" data-id="DhN6ZT1IsPf" data-cap="شامبين مطرّز، مجموعة 2027">
-        <img src="img/Dg72Q2-C3pr.jpg" width="696" height="870" loading="lazy" alt="بدلة عرس زهرية مطرّزة من مجموعة 2027" data-id="Dg72Q2-C3pr" data-cap="زهري، مجموعة 2027">
-        <img src="img/DgvHLPHxIO_.jpg" width="717" height="896" loading="lazy" alt="فستان عرس أبيض منفوش من مجموعة 2027" data-id="DgvHLPHxIO_" data-cap="أبيض منفوش، مجموعة 2027">
-        <img src="img/DWmIq9TCmLg.jpg" width="536" height="670" loading="lazy" alt="بدلة عرس بيضاء بكتف واحد وكُم شفاف" data-id="DWmIq9TCmLg" data-cap="أبيض بكم شفاف">
-        <img src="img/DbOO4d3KC_g.jpg" width="1014" height="1267" loading="lazy" alt="بدلة عرس بيضاء بصدر كورسيه لامع" data-id="DbOO4d3KC_g" data-cap="أبيض كورسيه">
-        <img src="img/DZFzYxRKwLO.jpg" width="546" height="682" loading="lazy" alt="بدلة عرس ذهبية مطرّزة" data-id="DZFzYxRKwLO" data-cap="ذهبي">
-        <img src="img/DUEA8loCjaJ.jpg" width="582" height="727" loading="lazy" alt="بدلة عروس سوداء بأكمام دانتيل" data-id="DUEA8loCjaJ" data-cap="أسود بأكمام دانتيل">
-        <img src="media/reels/DcEO17tKD64.jpg" width="480" height="720" loading="lazy" alt="بدلة عروس سوداء بصدر مطرّز وأكمام شفافة" data-id="DcEO17tKD64" data-cap="أسود مطرّز">
-        <img src="media/reels/DXZowKwirMD.jpg" width="480" height="720" loading="lazy" alt="بدلة عرس بيضاء منفوشة بصدر كورسيه" data-id="DXZowKwirMD" data-cap="أبيض ملكي">
-        <img src="media/reels/DVtkwKHqfPc.jpg" width="480" height="720" loading="lazy" alt="بدلة عرس ذهبية بياقة وأكمام مطرّزة" data-id="DVtkwKHqfPc" data-cap="ذهبي بياقة مطرّزة">
-        <img src="media/reels/DVJleOPiqWp.jpg" width="480" height="720" loading="lazy" alt="بدلة عرس بيضاء بياقة عالية وأكمام طويلة" data-id="DVJleOPiqWp" data-cap="أبيض بياقة عالية">
-        <img src="media/reels/DU0-C0JCgo9.jpg" width="480" height="720" loading="lazy" alt="بدلة عرس بيضاء بصدر شفاف وكشكش على الخصر" data-id="DU0-C0JCgo9" data-cap="أبيض بكشكش">
-        <img src="media/reels/DUoGbbkCt4r.jpg" width="480" height="720" loading="lazy" alt="بدلة عرس بلون النعناع مطرّزة بالكريستال" data-id="DUoGbbkCt4r" data-cap="نعناعي مطرّز">
-        <img src="media/reels/DUdwmVECo3O.jpg" width="480" height="720" loading="lazy" alt="بدلة عرس بيضاء بأكمام دانتيل" data-id="DUdwmVECo3O" data-cap="أبيض بأكمام دانتيل">
-        <img src="media/reels/DUTcdqyCuiH.jpg" width="480" height="720" loading="lazy" alt="بدلة عرس فضية بياقة عالية مطرّزة" data-id="DUTcdqyCuiH" data-cap="فضّي بياقة عالية">
+        <img class="on" src="img/white/DhN6ZT1IsPf.jpg" width="655" height="819" loading="lazy" alt="بدلة عرس شامبين مطرّزة بالكريستال من مجموعة 2027" data-id="DhN6ZT1IsPf" data-cap="شامبين مطرّز، مجموعة 2027">
+        <img src="img/white/Dg72Q2-C3pr.jpg" width="696" height="870" loading="lazy" alt="بدلة عرس زهرية مطرّزة من مجموعة 2027" data-id="Dg72Q2-C3pr" data-cap="زهري، مجموعة 2027">
+        <img src="img/white/DgvHLPHxIO_.jpg" width="717" height="896" loading="lazy" alt="فستان عرس أبيض منفوش من مجموعة 2027" data-id="DgvHLPHxIO_" data-cap="أبيض منفوش، مجموعة 2027">
+        <img src="img/white/DWmIq9TCmLg.jpg" width="536" height="670" loading="lazy" alt="بدلة عرس بيضاء بكتف واحد وكُم شفاف" data-id="DWmIq9TCmLg" data-cap="أبيض بكم شفاف">
+        <img src="img/white/DbOO4d3KC_g.jpg" width="1014" height="1267" loading="lazy" alt="بدلة عرس بيضاء بصدر كورسيه لامع" data-id="DbOO4d3KC_g" data-cap="أبيض كورسيه">
+        <img src="img/white/DZFzYxRKwLO.jpg" width="546" height="682" loading="lazy" alt="بدلة عرس ذهبية مطرّزة" data-id="DZFzYxRKwLO" data-cap="ذهبي">
+        <img src="img/white/DUEA8loCjaJ.jpg" width="582" height="727" loading="lazy" alt="بدلة عروس سوداء بأكمام دانتيل" data-id="DUEA8loCjaJ" data-cap="أسود بأكمام دانتيل">
+        <img src="img/white/DcEO17tKD64.jpg" width="480" height="720" loading="lazy" alt="بدلة عروس سوداء بصدر مطرّز وأكمام شفافة" data-id="DcEO17tKD64" data-cap="أسود مطرّز">
+        <img src="img/white/DXZowKwirMD.jpg" width="480" height="720" loading="lazy" alt="بدلة عرس بيضاء منفوشة بصدر كورسيه" data-id="DXZowKwirMD" data-cap="أبيض ملكي">
+        <img src="img/white/DVtkwKHqfPc.jpg" width="480" height="720" loading="lazy" alt="بدلة عرس ذهبية بياقة وأكمام مطرّزة" data-id="DVtkwKHqfPc" data-cap="ذهبي بياقة مطرّزة">
+        <img src="img/white/DVJleOPiqWp.jpg" width="480" height="720" loading="lazy" alt="بدلة عرس بيضاء بياقة عالية وأكمام طويلة" data-id="DVJleOPiqWp" data-cap="أبيض بياقة عالية">
+        <img src="img/white/DU0-C0JCgo9.jpg" width="480" height="720" loading="lazy" alt="بدلة عرس بيضاء بصدر شفاف وكشكش على الخصر" data-id="DU0-C0JCgo9" data-cap="أبيض بكشكش">
+        <img src="img/white/DUoGbbkCt4r.jpg" width="480" height="720" loading="lazy" alt="بدلة عرس بلون النعناع مطرّزة بالكريستال" data-id="DUoGbbkCt4r" data-cap="نعناعي مطرّز">
+        <img src="img/white/DUdwmVECo3O.jpg" width="480" height="720" loading="lazy" alt="بدلة عرس بيضاء بأكمام دانتيل" data-id="DUdwmVECo3O" data-cap="أبيض بأكمام دانتيل">
+        <img src="img/white/DUTcdqyCuiH.jpg" width="480" height="720" loading="lazy" alt="بدلة عرس فضية بياقة عالية مطرّزة" data-id="DUTcdqyCuiH" data-cap="فضّي بياقة عالية">
       </div>
       <figcaption id="fcap">شامبين مطرّز، مجموعة 2027</figcaption>
     </figure>
@@ -513,21 +515,21 @@ legend .small,.lbl .small{color:var(--muted);font-weight:400}
         <fieldset>
           <legend>البدلة</legend>
           <div class="looks" id="looks">
-            <label class="opt look"><input type="radio" name="look" value="DhN6ZT1IsPf" data-name="شامبين مطرّز، مجموعة 2027"><img src="img/DhN6ZT1IsPf.jpg" width="655" height="819" loading="lazy" alt=""><span>شامبين <span class="num">2027</span></span></label>
-            <label class="opt look"><input type="radio" name="look" value="Dg72Q2-C3pr" data-name="زهري، مجموعة 2027"><img src="img/Dg72Q2-C3pr.jpg" width="696" height="870" loading="lazy" alt=""><span>زهري <span class="num">2027</span></span></label>
-            <label class="opt look"><input type="radio" name="look" value="DgvHLPHxIO_" data-name="أبيض منفوش، مجموعة 2027"><img src="img/DgvHLPHxIO_.jpg" width="717" height="896" loading="lazy" alt=""><span>أبيض <span class="num">2027</span></span></label>
-            <label class="opt look"><input type="radio" name="look" value="DWmIq9TCmLg" data-name="أبيض بكم شفاف"><img src="img/DWmIq9TCmLg.jpg" width="536" height="670" loading="lazy" alt=""><span>أبيض بكم شفاف</span></label>
-            <label class="opt look"><input type="radio" name="look" value="DbOO4d3KC_g" data-name="أبيض كورسيه"><img src="img/DbOO4d3KC_g.jpg" width="1014" height="1267" loading="lazy" alt=""><span>أبيض كورسيه</span></label>
-            <label class="opt look"><input type="radio" name="look" value="DZFzYxRKwLO" data-name="ذهبي"><img src="img/DZFzYxRKwLO.jpg" width="546" height="682" loading="lazy" alt=""><span>ذهبي</span></label>
-            <label class="opt look"><input type="radio" name="look" value="DUEA8loCjaJ" data-name="أسود بأكمام دانتيل"><img src="img/DUEA8loCjaJ.jpg" width="582" height="727" loading="lazy" alt=""><span>أسود دانتيل</span></label>
-            <label class="opt look"><input type="radio" name="look" value="DcEO17tKD64" data-name="أسود مطرّز"><img src="media/reels/DcEO17tKD64.jpg" width="480" height="720" loading="lazy" alt=""><span>أسود مطرّز</span></label>
-            <label class="opt look"><input type="radio" name="look" value="DXZowKwirMD" data-name="أبيض ملكي"><img src="media/reels/DXZowKwirMD.jpg" width="480" height="720" loading="lazy" alt=""><span>أبيض ملكي</span></label>
-            <label class="opt look"><input type="radio" name="look" value="DVtkwKHqfPc" data-name="ذهبي بياقة مطرّزة"><img src="media/reels/DVtkwKHqfPc.jpg" width="480" height="720" loading="lazy" alt=""><span>ذهبي بياقة مطرّزة</span></label>
-            <label class="opt look"><input type="radio" name="look" value="DVJleOPiqWp" data-name="أبيض بياقة عالية"><img src="media/reels/DVJleOPiqWp.jpg" width="480" height="720" loading="lazy" alt=""><span>أبيض بياقة عالية</span></label>
-            <label class="opt look"><input type="radio" name="look" value="DU0-C0JCgo9" data-name="أبيض بكشكش"><img src="media/reels/DU0-C0JCgo9.jpg" width="480" height="720" loading="lazy" alt=""><span>أبيض بكشكش</span></label>
-            <label class="opt look"><input type="radio" name="look" value="DUoGbbkCt4r" data-name="نعناعي مطرّز"><img src="media/reels/DUoGbbkCt4r.jpg" width="480" height="720" loading="lazy" alt=""><span>نعناعي مطرّز</span></label>
-            <label class="opt look"><input type="radio" name="look" value="DUdwmVECo3O" data-name="أبيض بأكمام دانتيل"><img src="media/reels/DUdwmVECo3O.jpg" width="480" height="720" loading="lazy" alt=""><span>أبيض بأكمام دانتيل</span></label>
-            <label class="opt look"><input type="radio" name="look" value="DUTcdqyCuiH" data-name="فضّي بياقة عالية"><img src="media/reels/DUTcdqyCuiH.jpg" width="480" height="720" loading="lazy" alt=""><span>فضّي بياقة عالية</span></label>
+            <label class="opt look"><input type="radio" name="look" value="DhN6ZT1IsPf" data-name="شامبين مطرّز، مجموعة 2027"><img src="img/white/DhN6ZT1IsPf.jpg" width="655" height="819" loading="lazy" alt=""><span>شامبين <span class="num">2027</span></span></label>
+            <label class="opt look"><input type="radio" name="look" value="Dg72Q2-C3pr" data-name="زهري، مجموعة 2027"><img src="img/white/Dg72Q2-C3pr.jpg" width="696" height="870" loading="lazy" alt=""><span>زهري <span class="num">2027</span></span></label>
+            <label class="opt look"><input type="radio" name="look" value="DgvHLPHxIO_" data-name="أبيض منفوش، مجموعة 2027"><img src="img/white/DgvHLPHxIO_.jpg" width="717" height="896" loading="lazy" alt=""><span>أبيض <span class="num">2027</span></span></label>
+            <label class="opt look"><input type="radio" name="look" value="DWmIq9TCmLg" data-name="أبيض بكم شفاف"><img src="img/white/DWmIq9TCmLg.jpg" width="536" height="670" loading="lazy" alt=""><span>أبيض بكم شفاف</span></label>
+            <label class="opt look"><input type="radio" name="look" value="DbOO4d3KC_g" data-name="أبيض كورسيه"><img src="img/white/DbOO4d3KC_g.jpg" width="1014" height="1267" loading="lazy" alt=""><span>أبيض كورسيه</span></label>
+            <label class="opt look"><input type="radio" name="look" value="DZFzYxRKwLO" data-name="ذهبي"><img src="img/white/DZFzYxRKwLO.jpg" width="546" height="682" loading="lazy" alt=""><span>ذهبي</span></label>
+            <label class="opt look"><input type="radio" name="look" value="DUEA8loCjaJ" data-name="أسود بأكمام دانتيل"><img src="img/white/DUEA8loCjaJ.jpg" width="582" height="727" loading="lazy" alt=""><span>أسود دانتيل</span></label>
+            <label class="opt look"><input type="radio" name="look" value="DcEO17tKD64" data-name="أسود مطرّز"><img src="img/white/DcEO17tKD64.jpg" width="480" height="720" loading="lazy" alt=""><span>أسود مطرّز</span></label>
+            <label class="opt look"><input type="radio" name="look" value="DXZowKwirMD" data-name="أبيض ملكي"><img src="img/white/DXZowKwirMD.jpg" width="480" height="720" loading="lazy" alt=""><span>أبيض ملكي</span></label>
+            <label class="opt look"><input type="radio" name="look" value="DVtkwKHqfPc" data-name="ذهبي بياقة مطرّزة"><img src="img/white/DVtkwKHqfPc.jpg" width="480" height="720" loading="lazy" alt=""><span>ذهبي بياقة مطرّزة</span></label>
+            <label class="opt look"><input type="radio" name="look" value="DVJleOPiqWp" data-name="أبيض بياقة عالية"><img src="img/white/DVJleOPiqWp.jpg" width="480" height="720" loading="lazy" alt=""><span>أبيض بياقة عالية</span></label>
+            <label class="opt look"><input type="radio" name="look" value="DU0-C0JCgo9" data-name="أبيض بكشكش"><img src="img/white/DU0-C0JCgo9.jpg" width="480" height="720" loading="lazy" alt=""><span>أبيض بكشكش</span></label>
+            <label class="opt look"><input type="radio" name="look" value="DUoGbbkCt4r" data-name="نعناعي مطرّز"><img src="img/white/DUoGbbkCt4r.jpg" width="480" height="720" loading="lazy" alt=""><span>نعناعي مطرّز</span></label>
+            <label class="opt look"><input type="radio" name="look" value="DUdwmVECo3O" data-name="أبيض بأكمام دانتيل"><img src="img/white/DUdwmVECo3O.jpg" width="480" height="720" loading="lazy" alt=""><span>أبيض بأكمام دانتيل</span></label>
+            <label class="opt look"><input type="radio" name="look" value="DUTcdqyCuiH" data-name="فضّي بياقة عالية"><img src="img/white/DUTcdqyCuiH.jpg" width="480" height="720" loading="lazy" alt=""><span>فضّي بياقة عالية</span></label>
           </div>
           <div class="chips undecided"><label class="opt"><input type="radio" name="look" value="" data-name="" checked><span class="chip">لسا ما قررت، بشوف بالمحل</span></label></div>
         </fieldset>
@@ -671,6 +673,9 @@ legend .small,.lbl .small{color:var(--muted);font-weight:400}
   /* the reels window: a loop plays only while it is on screen */
   var track=document.getElementById('rtrack');
   if(track){
+    var wide=matchMedia('(min-width:900px)');
+    function strip(){if(wide.matches){track.setAttribute('tabindex','0');track.setAttribute('role','region')}else{track.removeAttribute('tabindex');track.removeAttribute('role')}}
+    strip();(wide.addEventListener?wide.addEventListener('change',strip):wide.addListener(strip));
     var vids=[].slice.call(track.querySelectorAll('video'));
     if(!reduce&&'IntersectionObserver' in window){
       var vio=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()})},{threshold:.6});
